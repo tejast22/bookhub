@@ -1,0 +1,504 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    height:100%;
+    width:100%;
+    
+    
+}
+header{
+    /* border:1px solid orange; */
+    height:9%;
+    width:100%;
+    display:flex;
+    align-items:center;
+    background-color:#3E2723;
+    position:sticky;
+    top: 0px;        /* This tells it to stick to the very top */
+    z-index: 999;
+}
+#bookhub{
+    /* border: 2px solid orangered; */
+    height: 100%;
+    width:52%;
+}
+#bookhub p{
+    height:100%;
+    width:100%;
+    margin: 14px 250px;
+    color:white;
+    font-size:27px;
+}
+#bookhub p b span{
+    color:#FFA000;
+}
+#ulandbutton{
+    /* border: 5px solid green; */
+    height:100%;
+    width:23%;
+}
+#listofnav{
+    list-style-type:none;
+    display:flex;
+    margin: 20px auto;
+}
+#listofnav li a{
+    color:#c9a882;
+    text-decoration:none;
+}
+#mycart{
+    height: 65%;
+    width: 8%;
+    border-radius:8px;
+    border:none;
+    background-color:#FFA000;
+    cursor:pointer;
+}
+main{
+    border:1px solid yellow;
+    height: 100%;
+    width:100%;
+}
+main article{
+    height: 72%;
+    width:100%;
+    border:2px solid pink;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background-color:#FFF8F0;
+}
+main article div{
+    height:75%;
+    width:37%;
+    /* border: 5px solid turquoise; */
+    display:flex;
+    flex-direction:column;
+    align-items:self-start;
+    justify-content:flex-start;
+    margin-bottom: 50px;
+}
+#booksavailable{
+    height:25%;
+    border: 1px solid #FFA000;
+    border-radius:8px;
+}
+#booksavailable b{
+    height:100%;
+    width: 30%;
+    border: 1px solid #FFA000;
+    border-radius:25px;
+    margin-left:10px;
+    padding:6px;
+    font-size:16px;
+    color:#FFA000;
+    background-color:#FFF3E0;
+}
+main article div h1{
+    font-size: 45px;
+}
+main article div h1 span{
+    color:#FFA000;
+}
+main div p{
+    font-size:21px;
+}
+#searchtype{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border: 1px solid #FFA000;
+    border-radius: 25px;
+    height: 38%;
+    width: 75%;
+    box-shadow: 2px 2px lightgray;
+}
+#searchtype input{
+    border:none;
+    margin-left:10px;
+    height: 86%;
+}
+#searchtype button{
+    height: 75%;
+    width: 30%;
+    border-radius: 65px;
+    border:none;
+    font-size: 16px;
+    color:white;
+    background-color:#FFA000;
+    margin-right:4px;
+}
+#imagelibrary{
+    height:75%;
+    width:37%;
+}
+#imagelibrary img{
+    height:95%;
+    width:98%;
+    margin-top:5px;
+    border-radius: 8px;
+}
+
+
+#booksgenre {
+    border: 2px solid teal;
+    height: auto;  
+    width: 100%;
+    text-align: center; 
+    padding-top: 40px;
+    padding-bottom: 60px; 
+}
+
+
+#booksgenre p, 
+#booksgenre h1, 
+#booksgenre h3, 
+#booksgenre b, 
+#booksgenre span {
+    height: auto !important;  
+    width: auto !important;   
+    margin: 0;                
+}
+
+
+.genre-subtitle {
+    color: #FFA000; 
+    font-size: 18px;
+    margin-bottom: 10px !important; 
+    display: block; 
+}
+
+.genre-title {
+    font-size: 40px;
+    margin-bottom: 50px !important; 
+}
+#booksgenre > div {
+    height: auto !important; 
+    border: 1px solid darkviolet; 
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    width: 90%;
+    margin: 0 auto;
+}
+#booksgenre > div > div {
+    height: 150px !important; 
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    background-color: #FAFAFA;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s; 
+    cursor: pointer;
+}
+
+#booksgenre > div > div:hover {
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+    border-color: #FFA000;
+}
+
+.category-icon {
+    font-size: 45px;       
+    margin-bottom: 10px !important;   
+}
+
+#booksgenre > div > div h3 {
+    font-size: 20px;       
+    margin-bottom: 5px !important;
+}
+
+#booksgenre > div > div p {
+    font-size: 14px;       
+    color: #666;           
+}
+#staffpicksandpopularbooks{
+    height:100%;
+    width:100%;
+    border:5px solid violet;
+    display:flex;
+    flex-direction:column;
+    background-color:#FDF6E3;
+    /* justify-content:center;
+    align-items:center; */
+}
+.staffpicks{
+    border:1px solid indigo;
+    margin:0px auto;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:end;
+    height:0%;
+}
+.popularbooksthisweek{
+    border:1px solid darkgoldenrod;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:15%;
+
+}
+.divisionforbooks{
+    border:1px solid aqua;
+    height:60%;
+    width:80%;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    justify-content:space-around;
+    align-items:center;
+}
+.specialbooks{
+    border: 1px solid springgreen;
+    width:90%;
+    height:80%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    border-radius:15px;
+    overflow:hidden;
+    background-color:white;
+}
+.specialbooks img{
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    height:55%;
+}
+.specialbooks b,
+.specialbooks p{
+    width:90%;
+}
+.specialbooks b{
+    color:#3E2723;
+    margin-top:20px;
+}
+.authorname{
+    font-size:14px;
+    margin-top:5px;
+    color:#E0E0E0;
+}
+.starscolor{
+    width:90%;
+    color:#FFA000;
+}
+.priceandbutton{
+    border:1px solid slateblue;
+    width:90%;
+    height:20%;
+    margin: 15px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:18px;
+    color:#3E2723;
+    font-size:20px;
+}
+.priceandbutton button{
+    height: 160%;
+    width:38%;
+    background-color:#3E2723;
+    color:white;
+    font-weight:600;
+    border-radius:5px;
+}
+.ourstory{
+    border:1px solid red;
+    height:100%;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.imagesoflibrary{
+    height:36%;
+    width:38%;
+    display:grid;
+    justify-content:right;
+    align-items:end;
+    padding: 0px 25px;
+}
+.imagesoflibrary img{
+    border-radius:10px
+}
+.ourstory button{
+    height: 90%;
+    width: 35%;
+    border-radius:7px;
+    border:none;
+    background-color:#3E2723;
+    color:white;
+    cursor:pointer;
+}
+.booksinformation span{
+    color:#FFA000;
+    font-size:18px;
+}
+.booksinformation h1{
+    margin-top:-25px;
+    font-size:40px;
+    margin-bottom:15px;
+}
+.booksinformation p{
+    font-size:16px;
+    color:#8E6866;
+    margin-bottom:10px;
+}
+.readerreviews{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:80%;
+    width:100%;
+}
+.readerreviews p{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.readerreviews h1{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:-200px;
+}
+.readerreviews div{
+    border: 1px solid firebrick;
+    width:80%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:-50px;
+}
+.forinternalcolumns{
+    border:1px solid indianred;
+    width:25%;
+    height:100%;
+    display:grid;
+    flex-direction:column;
+    
+}
+.forinternalcolumns p{
+    font-size:16px;
+}
+.usernameandreview{
+    border:1px solid forestgreen;
+    display:flex;
+    height:30%;
+}
+.usernameandreview img{
+    border:1px solid fuchsia;
+    display:flex;
+    width:20%;
+    height:100%
+}
+.usernameandreview div{
+    display:flex;
+}
+.nevermissanewrelease{
+    border:1px solid green;
+    height:40%;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    background-color:#FFA000;
+}
+.nevermissanewrelease h1{
+    display:grid;
+    align-items:center;
+    justify-content:center;
+    margin-top:50px;
+}
+.nevermissanewrelease p{
+    display:grid;
+    align-items:center;
+    justify-items:center;
+    margin-top:-20px;
+    font-size:18px;
+}
+.nevermissanewrelease div{
+    border:1px solid green;
+    display:flex;
+    flex-direction:row;
+    height:60%;
+    width:35%;
+    border-radius:25px;
+    background-color:white;
+}
+.nevermissanewrelease div input{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:80%;
+    width:70%;
+    margin-left:25px;
+    margin-top:5px;
+    border:none;
+}
+.nevermissanewrelease div button{
+    display:flex;
+    margin-left:10px;
+    margin-top:6px;
+    height:75%;
+    width:20%;
+    border-radius:25px;
+    align-items:center;
+    justify-content:center;
+    border:none;
+    background-color:#3E2723;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+}
+.categoriesandsupport{
+    border:1px solid darkblue;
+    display:flex;
+    height:37%;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    background-color:#3E2723;
+}
+.categoriesandsupport article{
+    border:1px solid yellow;
+    width:70%;
+    height:90%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background-color:#3E2723;
+}
+.categoriesandsupport div{
+    border:1px solid lightgreen;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    width:25%;
+    height:90%;
+    margin-top:5%;
+    background-color:#3E2723;
+}
+.categoriesandsupport h1{
+    font-size:24px;
+}
+.categoriesandsupport p{
+    font-size:16px;
+}
+#bookshubonlinestore{
+    border: 3px solid darkmagenta;
+    width:50%;
+}
+footer{
+    border:1px solid darkmagenta;
+    height:8%;
+    width:100%;
+}
